@@ -1,5 +1,7 @@
 # E0a · 素性判据与逐位成本
 
+2026-12-15 [低重数支撑与四次素元的临界下降](E0a-low.md)。依赖 Family 385 的重数至多二推论和独立的复乘终检分开。二三光滑且四整除的参数只验一个临界长度字段，无需格或和枚举。含云端复核与限制。
+
 2026-12-15 新进展见[复乘单标量、固定起点和临界数域窗](E0a-cm.md)、[连续段编码及观察限制](E0a-cm-cost.md)、[实测、形式化边界与云端复跑](E0a-cm-run.md)。适用于指定结构族，通用冻结时限仍未解决。
 
 [冻结题面](https://www.goldbach.tech/problems/prime-certificates/api/task?lemma=L-prime-certificates-faster-uniform-bit-race) · [EF 接口](EF.md) · [Lean 入口](../BitRace/EF/Criterion.lean)

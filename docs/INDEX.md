@@ -25,6 +25,9 @@
 
 ## Lucas 共享幂与连续模平方
 
+- [Lucas 第四十三轮　带权双模接续与真实平方](worklog/2026-12-15-lucas-dual.md)
+- [Lucas 第四十三轮　小商环、分离份额和自适应宽度](worklog/2026-12-15-lucas-dual-freq.md)
+- [Lucas 第四十三轮　双栈程序、费用和云端复验](worklog/2026-12-15-lucas-dual-cost.md)
 - [Lucas 共享幂、连续平方与证书判定](worklog/2026-12-12-lucas-fusion.md)
 - [Lucas 共享幂的加法链上界](worklog/2026-12-12-lucas-shared-powers.md)
 - [第二十九轮　从函数次数到整帧通信，再到短指数折叠](worklog/2026-12-13-lucas-cut.md)
@@ -49,6 +52,8 @@
 
 ## 统一制证、周期与阶
 
+- [第四十轮　真实阶选取、坏导子比例和卷积筛](worklog/2026-12-15-screen-order.md)
+- [第四十轮解析附录　带许多小标签的光滑移位素数](worklog/2026-12-15-screen-shift.md)
 - [从一位素数证书提取的算法](worklog/2026-12-12-uniform-pair-algorithms.md)
 - [双侧阶、单标量范数与四次约数证书](worklog/2026-12-13-bilateral-quartic.md)
 - [第二十四轮 · 生成与验证的联合次数、满阶投影及首次装帧取样](worklog/2026-12-13-coupled-degree.md)
@@ -76,6 +81,7 @@
 
 ## E0a 快速素性判据
 
+- [E0a · 低重数支撑、复乘临界点的整数下降](E0a-low.md)
 - [E0a · 未知实际阶、短商与两个模数的联合证明](E0a-actual.md)
 - [E0a 进位判据、单个阶见证和短字分流](E0a-carry.md)
 - [E0a　从一次模乘到连续模幂](E0a-chain.md)
@@ -134,6 +140,10 @@
 
 ## E3 合数快速拒绝
 
+- [E3 第四十四轮 · 子集同步与三个真实因子的差值](E3-delta.md)
+- [E3 第四十四轮 · 双窗交格、临界余量与五因子障碍](E3-delta-pair.md)
+- [E3 第四十四轮 · 先斜后平的投影与第一层缩维](E3-delta-strip.md)
+- [E3 第四十四轮 · 齐次验证、单字修复、实测和复验](E3-delta-run.md)
 - [E3 第三十八轮 · 复现和验证范围](E3-apex-machine.md)
 - [E3 第三十八轮 · 双模交格、换根次数与新的全覆盖端点](E3-apex.md)
 - [稀疏进位、两条早拒绝规则与三轨平方](E3-carry.md)

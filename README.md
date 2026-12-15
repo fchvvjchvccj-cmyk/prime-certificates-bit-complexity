@@ -14,10 +14,12 @@
 | --- | --- | --- |
 | 机器语义、首次停机与最低成本 | [A 至 D 总装](docs/worklog/2026-12-12-bit-race-abcd.md) | [ABCD](BitRace/ABCD.lean) |
 | E、F 联合计时与重放 | [时间目标与接口](docs/EF.md) · [联合研究记录](docs/worklog/2026-12-14-dot-ef-progress.md) | [Speed](BitRace/Speed.lean) · [重放模块](BitRace/Replay) |
-| Lucas 共享幂与连续模平方 | [第 42 轮独立二三迹与跨层接续](docs/worklog/2026-12-15-lucas-split.md) | [LucasSplitGate](lean/LucasSplitGate.lean) |
-| 统一制证与验证 | [第 39 轮周期整基、五标签与分层范数](docs/worklog/2026-12-15-period-lift.md) | [RaceLift](research/uniform/lean/RaceLift.lean) |
-| E3 合数快速拒绝 | [第 43 轮真实阶与全环二部同步](docs/E3-sync.md) | [SyncGate](tools/e3/SyncGate.lean) |
-| E0a 快速素性判据 | [复乘单标量与临界数域窗](docs/E0a-cm.md) · [研究索引](docs/E0a.md) | [SpLabel](tools/e0a/SpLabel.lean) · [复乘实验](tools/e0a/EcEnd.lean) |
+| Lucas 共享幂与连续模平方 | [第 43 轮带权双模接续与真实平方](docs/worklog/2026-12-15-lucas-dual.md) | [LucasDualCRT](lean/LucasDualCRT.lean) |
+| 统一制证与验证 | [第 40 轮真实阶选取与卷积筛](docs/worklog/2026-12-15-screen-order.md) · [解析附录](docs/worklog/2026-12-15-screen-shift.md) | [RaceScreen](research/uniform/lean/RaceScreen.lean) |
+| E3 合数快速拒绝 | [第 44 轮子集同步与三个真实因子的差值](docs/E3-delta.md) | [DeltaBound](tools/e3/DeltaBound.lean) |
+| E0a 快速素性判据 | [低重数支撑与复乘临界点的整数下降](docs/E0a-low.md) · [研究索引](docs/E0a.md) | [LoLift](tools/e0a/LoLift.lean) |
+
+[Lucas 计时对照](docs/worklog/2026-12-15-lucas-dual-cost.md)在原 83 位同组宽样例上把制证和验证的合计步数从 395,719 降到 360,331。统一制证第 40 轮的三个全局费用上界属于纸笔推导，Lean 模块覆盖其中的局部不等式。
 
 这些路线对输入结构、因子供应和访问模型的假设各不相同。请结合原报告中的条件、反例和未解部分阅读。本版没有对合并后的整库重新编译。
 
@@ -25,7 +27,7 @@
 
 联合验证使用 `lean/` 中的 120 个 `Race*.lean` 文件，与 E0a 的 `EuclidStrip` 等名称一致。联合入口可用 `lake build BitRace.EndpointRace` 构建。E3 的验证脚本见 [tools/e3](tools/e3)。
 
-复现统一素性研究时，在独立工作副本中将 [research/uniform/lean](research/uniform/lean) 的 364 个文件覆盖到 `lean/`。其中 33 个恢复原名和定义，331 个补入后续研究，与其余 87 个共用文件组成原版 451 个模块。按该研究记录单独编译，避免混用两种命名空间。
+复现统一素性研究时，在独立工作副本中将 [research/uniform/lean](research/uniform/lean) 的 365 个文件覆盖到 `lean/`。其中 33 个恢复原名和定义，332 个补入后续研究，与其余 87 个共用文件组成原版 452 个模块。按该研究记录单独编译，避免混用两种命名空间。
 
 从 [ABCD 总装](BitRace/ABCD.lean) 开始阅读。`Integration.frozen_iff_minima` 给出[冻结命题](lean/Conjectures/PrimeCertificates/FasterUniformBitRace.lean)与最低费用比较的双向等价。`Integration.fixedPairABCD` 将首次停机、正确性和剩余的速度目标放在同一对固定程序上。详见[证明路线和版本记录](docs/worklog/2026-12-12-bit-race-abcd.md)。
 
