@@ -1,0 +1,33 @@
+import RaceClaspLocal
+
+/-! 对本轮公开定理逐条检查公理。 -/
+#print axioms BitRace.Thirteen.cycle
+#print axioms BitRace.Thirteen.normT
+#print axioms BitRace.Thirteen.pair
+#print axioms BitRace.Thirteen.norms
+#print axioms BitRace.Thirteen.second
+#print axioms BitRace.Thirteen.third
+#print axioms BitRace.Thirteen.sixth
+#print axioms BitRace.Thirteen.hop
+#print axioms BitRace.Thirteen.delta
+#print axioms BitRace.Thirteen.half
+#print axioms BitRace.Thirteen.miss
+#print axioms BitRace.Thirteen.forceTwo
+#print axioms BitRace.Thirteen.extra
+#print axioms BitRace.Thirteen.packet
+#print axioms BitRace.Thirteen.clasp
+#print axioms BitRace.Thirteen.directCost
+#print axioms BitRace.Thirteen.quad
+#print axioms BitRace.Thirteen.quadTop
+#print axioms BitRace.Thirteen.quadMiss
+#print axioms BitRace.Thirteen.chooseSide
+#print axioms BitRace.Thirteen.conclude
+#print axioms BitRace.Thirteen.capture
+#print axioms BitRace.Thirteen.complement
+#print axioms BitRace.Thirteen.minimal
+#print axioms BitRace.Thirteen.firstBits
+#print axioms BitRace.Thirteen.finalBits
+#print axioms BitRace.Thirteen.smallGridBits
+#print axioms BitRace.Thirteen.auxiliary
+#print axioms BitRace.Thirteen.twoBlocks
+#print axioms BitRace.Thirteen.gate

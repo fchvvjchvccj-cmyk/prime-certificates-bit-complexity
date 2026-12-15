@@ -1,0 +1,22 @@
+import LucasBraidSum
+
+/-! 更大输入独立证素。只提交两个已分别吸收固定系数的迹。 -/
+namespace LucasBraid
+
+theorem window : LucasSparseEnd.Bound 35 6 8 := by
+  refine ⟨by decide,?_,?_,by decide⟩
+  · intro i hi;interval_cases i <;> decide
+  intro i hi hi';interval_cases i <;> decide
+
+set_option maxRecDepth 60000 in
+set_option maxHeartbeats 4000000 in
+theorem large : Nat.Prime
+    218908841285677682001556743295636121918264158338238222923840609209906732990900667269603224160536395225200100460598152147153918736719 := by
+  apply strong (k:=40) (by decide) (by decide)
+    (original window (by decide) (by decide))
+    31715751763370665024576098526232714207837074225085680333095923012502935386758018044584115212746392310799234540076827170785624742332
+    150220822196085730323892817777055177664185611270152408506586176616176158217546198579216390342462464695187800719992710409814551842468
+  · decide +kernel
+  decide +kernel
+
+end LucasBraid

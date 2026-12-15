@@ -1,0 +1,8 @@
+{
+  "bits": 2048,
+  "prime": true,
+  "leaves": [
+    {"word": "0", "time": 2804026, "accept": true},
+    {"word": "1", "time": 4045, "accept": false}
+  ]
+}
